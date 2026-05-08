@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>iOS To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- Header -->
+  <header class="top-bar">
+    <h2>My Tasks</h2>
+    <span id="date"></span>
+  </header>
+
+  <!-- Task List -->
+  <ul id="taskList" class="task-list"></ul>
+
+  <!-- Floating Add Button -->
+  <button class="fab" onclick="openModal()">＋</button>
+
+  <!-- Bottom Nav -->
+  <div class="bottom-nav">
+    <button onclick="setFilter('all')">All</button>
+    <button onclick="setFilter('pending')">Pending</button>
+    <button onclick="setFilter('completed')">Done</button>
+  </div>
+
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+
+    <h3>Add Task</h3>
+
+    <input id="taskInput" placeholder="Task title">
+
+    <select id="priority">
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+
+    <input type="date" id="dueDate">
+    <input id="category" placeholder="Category">
+
+    <button onclick="addTask()">Save Task</button>
+    <button class="close" onclick="closeModal()">Cancel</button>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

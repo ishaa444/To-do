@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  
+  body {
+    background: #e5e5ea;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  /* Phone Container */
+  .phone {
+    width: 375px;
+    height: 700px;
+    background: #f9f9f9;
+    border-radius: 30px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Top Bar */
+  .top-bar {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  /* Task List */
+  .task-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px;
+  }
+  
+  .task-list li {
+    background: white;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .completed {
+    text-decoration: line-through;
+    color: gray;
+  }
+  
+  /* Floating Button */
+  .fab {
+    position: absolute;
+    bottom: 80px;
+    right: 30px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #007aff;
+    color: white;
+    font-size: 28px;
+    border: none;
+  }
+  
+  /* Bottom Nav */
+  .bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    background: white;
+    border-top: 1px solid #ddd;
+  }
+  
+  .bottom-nav button {
+    border: none;
+    background: none;
+    font-size: 16px;
+  }
+  
+  /* Modal */
+  .modal {
+    position: fixed;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.3);
+    transition: 0.3s;
+  }
+  
+  .modal.active {
+    bottom: 0;
+  }
+  
+  .modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 20px 20px 0 0;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+  }
+  
+  .modal input, .modal select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+  }
+  
+  .close {
+    background: red;
+    color: white;
+  }
